@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLOSUS — 연결과 흐름이 기록의 가치를 더합니다</title>
+  <meta name="description" content="일정, 할 일, 메모, 연락처를 하나의 연결된 흐름으로 정리하는 로컬 우선 개인 관리 앱 FLOSUS (지은소프트)." />
+  <style>
+    :root {
+      --bg: #F8FAF9;
+      --surface: #FFFFFF;
+      --teal: #176B68;
+      --mint: #28B59E;
+      --forest: #0D3E3C;
+      --aqua: #E2F4F2;
+      --text: #0F2423;
+      --muted: #526D6A;
+      --border: #DCEBE8;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0B1918;
+        --surface: #122322;
+        --teal: #4FD1BC;
+        --mint: #28B59E;
+        --forest: #0D3E3C;
+        --aqua: #173432;
+        --text: #EDF8F6;
+        --muted: #99B9B5;
+        --border: #203A38;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1E877E 0%, #146360 52%, #0B3836 100%);
+      color: #F0FDFA;
+      padding: 64px 20px 56px;
+      text-align: center;
+    }
+    .hero-inner { max-width: 760px; margin: 0 auto; }
+    .app-icon {
+      width: 96px;
+      height: 96px;
+      border-radius: 24px;
+      box-shadow: 0 14px 32px rgba(4, 24, 23, 0.38);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 2.4rem; letter-spacing: 0.06em; font-weight: 800; }
+    .sub-tag {
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      color: #8AF6E4;
+      margin-top: 6px;
+      font-weight: 600;
+    }
+    .slogan {
+      font-size: 1.15rem;
+      color: #E2F4F2;
+      margin-top: 16px;
+      font-weight: 500;
+    }
+    .nav-links {
+      margin-top: 28px;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .btn-primary { background: #F0FDFA; color: #0D3E3C; }
+    .btn-outline { border: 1.5px solid rgba(226, 244, 242, 0.65); color: #F0FDFA; }
+    main { max-width: 860px; margin: 0 auto; padding: 40px 20px 64px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+      margin-top: 12px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+    .card h2 {
+      font-size: 1.05rem;
+      color: var(--teal);
+      margin-bottom: 8px;
+    }
+    .card p { font-size: 0.94rem; color: var(--muted); }
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin: 36px 0 12px;
+    }
+    .trust-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+    }
+    .trust-box ul { padding-left: 20px; color: var(--muted); }
+    .trust-box li { margin: 8px 0; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 20px;
+      text-align: center;
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+    footer a { color: var(--teal); text-decoration: none; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <img src="assets/flosus_icon_512.png" alt="FLOSUS 앱 아이콘" class="app-icon" />
+      <h1>FLOSUS</h1>
+      <div class="sub-tag">RECORDS · FLOW · NEXUS</div>
+      <p class="slogan">연결과 흐름이 기록의 가치를 더합니다.</p>
+      <div class="nav-links">
+        <a class="btn btn-primary" href="privacy.html">개인정보처리방침</a>
+        <a class="btn btn-outline" href="mailto:kth0989@gmail.com">문의하기</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h2 class="section-title">FLOSUS 주요 기능</h2>
+    <div class="grid">
+      <div class="card">
+        <h2>하나로 이어지는 기록</h2>
+        <p>메모, 할 일, 일정, 연락처를 서로 연결하고 타임라인으로 일의 흐름을 한눈에 돌아봅니다.</p>
+      </div>
+      <div class="card">
+        <h2>빠른 입력 &amp; 홈 위젯 3종</h2>
+        <p>이동식 + 버튼과 빠른 기록(1×1), 빠른 실행 바(4×1), 오늘의 기록(4×2) 위젯으로 바로 기록합니다.</p>
+      </div>
+      <div class="card">
+        <h2>로컬 우선 &amp; 암호화 백업</h2>
+        <p>자체 서버 없이 내 기기에 저장되며 기기(Documents/FLOSUS)와 구글 드라이브 자동 암호화 백업을 지원합니다.</p>
+      </div>
+      <div class="card">
+        <h2>선택적 구글 연동 · 다기기 동기화</h2>
+        <p>원할 때만 구글 캘린더·할 일·연락처를 연결하고, 여러 기기 간 종단간 암호화 동기화를 사용할 수 있습니다.</p>
+      </div>
+    </div>
+
+    <h2 class="section-title">개인정보 및 데이터 보호 원칙</h2>
+    <div class="trust-box">
+      <ul>
+        <li>FLOSUS는 별도의 자체 클라우드 서버를 운영하지 않으며, 분석·광고 SDK를 포함하지 않습니다.</li>
+        <li>구글 연동은 사용자가 직접 권한을 허용한 경우에만 기기에서 Google API로 직접 통신합니다.</li>
+        <li>암호화 백업(PBKDF2-HMAC-SHA256 + Tink AES-256-GCM)과 다기기 종단간 암호화(AES-256-GCM)로 기록을 보호합니다.</li>
+        <li>자세한 내용은 <a href="privacy.html" style="color:var(--teal);font-weight:600;">개인정보처리방침</a>에서 확인하실 수 있습니다.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>운영 주체:</strong> 지은소프트 &nbsp;·&nbsp; <strong>문의:</strong> <a href="mailto:kth0989@gmail.com">kth0989@gmail.com</a></p>
+    <p style="margin-top:8px;"><a href="privacy.html">개인정보처리방침</a></p>
+  </footer>
+</body>
+</html>
