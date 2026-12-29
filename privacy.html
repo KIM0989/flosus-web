@@ -73,7 +73,7 @@
     <div class="wrap">
       <a class="top-link" href="index.html">← FLOSUS 홈</a>
       <h1>FLOSUS 개인정보처리방침</h1>
-      <p class="meta">운영 주체: 지은소프트 &nbsp;·&nbsp; 시행일: 2026-12-26 &nbsp;·&nbsp; 기준 앱 버전: Android 0.1.0+56 (Android 10 이상)</p>
+      <p class="meta">운영 주체: 지은소프트 &nbsp;·&nbsp; 개정일: 2026-12-29 &nbsp;·&nbsp; 대상: Android 앱 (0.1.0+57) · PC 웹 PWA (flosus-web.pages.dev)</p>
     </div>
   </header>
 
@@ -106,7 +106,8 @@
         <li><strong>구글 할 일 (<code>tasks</code>):</strong> 할 일 가져오기 및 앱에서 작성·수정·완료·삭제한 할 일의 자동 동기화 반영</li>
         <li><strong>구글 연락처 (<code>contacts.readonly</code>):</strong> 읽기 전용 연락처 가져오기 및 기록-사람 연결 (연락처 쓰기 권한 미요청)</li>
         <li><strong>구글 드라이브 전용 폴더 (<code>drive.file</code>):</strong> 사용자가 허용한 앱 전용 폴더(<code>내 드라이브/FLOSUS</code>)에 암호화 백업 파일 저장 및 최신 백업 복원 (다른 드라이브 파일에는 접근하지 않음)</li>
-        <li><strong>다른 기기와 동기화 (<code>drive.appdata</code>, 선택 활성화):</strong> 사용자가 <strong>[다른 기기와 동기화]</strong>를 직접 켠 경우에만 Google Drive의 숨김 앱 전용 공간(<code>appDataFolder</code>)을 사용합니다. 동기화되는 모든 기록 본문은 <strong>AES-256-GCM으로 종단간 암호화</strong>되며, 로컬 암호화 키는 Android Keystore 마스터 키로 보호되고 백그라운드 전환·종료·로그아웃 시 메모리에서 즉시 제거됩니다.</li>
+        <li><strong>다른 기기와 동기화 (<code>drive.appdata</code>, 선택 활성화):</strong> 사용자가 <strong>[다른 기기와 동기화]</strong>를 직접 켠 경우에만 Google Drive의 숨김 앱 전용 공간(<code>appDataFolder</code>)을 사용합니다. 동기화되는 모든 기록 본문은 <strong>AES-256-GCM으로 종단간 암호화</strong>되며, Android에서는 로컬 암호화 키를 Android Keystore 마스터 키로 보호하고 백그라운드 전환·종료·로그아웃 시 메모리에서 즉시 제거합니다.</li>
+        <li><strong>PC 웹 버전 (FLOSUS Web PWA, <code>https://flosus-web.pages.dev</code>):</strong> 별도 서버가 없는 정적 웹 앱(PWA)으로, 브라우저에서 Google OAuth(<code>openid</code>, <code>email</code>, <code>drive.appdata</code>)만 요청해 본인 Google Drive의 <code>appDataFolder</code>에 직접 통신합니다. OAuth 접근 토큰은 브라우저 메모리에서만 보관되며(<code>localStorage</code>/쿠키 미저장), 복호화는 브라우저 내장 WebCrypto API(Web Worker)에서 로컬 처리됩니다. 복호화된 캐시는 브라우저 로컬 <code>IndexedDB</code>에만 저장되며, 30분 미사용 시 자동 잠금 및 로그아웃 시 즉시 삭제됩니다. <em>“이 개인 기기에서 잠금 유지”</em>를 직접 선택한 경우에만 추출 불가능(<code>non-extractable</code>) <code>CryptoKey</code>를 IndexedDB에 보관하며, 공용 PC에서는 사용하지 않도록 안내합니다.</li>
       </ul>
       <p class="note">원탭 통합 동의 완료 시 사용자의 편의를 위해 구글 자동 동기화 및 구글 드라이브 자동 백업이 자동으로 켜지며, 설정 화면에서 언제든지 끌 수 있습니다. FLOSUS는 Google API 서비스 사용자 데이터 정책(제한적 사용 요구사항 포함)을 준수하며, 사용자의 Google 데이터를 제3자에게 제공하거나 광고·AI 모델 학습에 사용하지 않습니다.</p>
     </section>
@@ -140,6 +141,7 @@
       <ul>
         <li><strong>운영 주체:</strong> 지은소프트</li>
         <li><strong>지원 이메일:</strong> <a href="mailto:kth0989@gmail.com" style="color:var(--teal);font-weight:600;">kth0989@gmail.com</a></li>
+        <li><strong>PC 웹 버전 주소:</strong> <a href="https://flosus-web.pages.dev/" target="_blank" rel="noopener noreferrer" style="color:var(--teal);font-weight:600;">https://flosus-web.pages.dev/</a></li>
         <li><strong>개인정보처리방침 주소:</strong> <code>https://kim0989.github.io/flosus-web/privacy.html</code></li>
       </ul>
     </section>
